@@ -1,0 +1,5 @@
+python_random_seed=20261212
+numpy_seed=20261212
+torch_seed=20261212
+cuda_deterministic=True
+cudnn_benchmark=False

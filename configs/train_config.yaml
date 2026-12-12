@@ -1,0 +1,31 @@
+# MFDOP training configuration (synthetic reproduction)
+seed: 20261212
+deterministic: true
+dataset:
+  name: OMCD
+  classes: [Dental Caries, Periodontitis, Oral Lichen Planus, Oral Candidiasis, Aphthous Stomatitis, Oral Leukoplakia]
+  train: 8736
+  val: 1872
+  test: 1872
+model:
+  text_encoder_layers: 6
+  text_hidden_dim: 512
+  text_attention_heads: 8
+  image_backbone: ViT-Base
+  image_patch_size: 16
+  image_hidden_dim: 768
+  fusion_heads: 8
+  fusion_dropout: 0.3
+  gated_attention: true
+training:
+  epochs: 120
+  batch_size: 32
+  optimizer: AdamW
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  lr_schedule: cosine
+  warmup_ratio: 0.05
+  lambda_diagnosis: 1.0
+  lambda_prognosis: 0.5
+  lambda_alignment: 0.2
+  early_stopping_patience: 15

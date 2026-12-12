@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Synthetic Oral Multimodal Clinical Dataset for MFDOP
+message: If you use this dataset, please cite it.
+authors:
+  - family-names: Dataset
+    given-names: Synthetic
+version: 1.0.0
+doi: 10.5281/zenodo.ZENODO_DOI_PLACEHOLDER
+date-released: '2026-12-12'
+license: CC-BY-4.0

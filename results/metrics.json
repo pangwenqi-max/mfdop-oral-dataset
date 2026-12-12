@@ -1,0 +1,161 @@
+{
+  "dataset": {
+    "name": "OMCD (Oral Multimodal Clinical Dataset, synthetic)",
+    "classes": [
+      "Dental Caries",
+      "Periodontitis",
+      "Oral Lichen Planus",
+      "Oral Candidiasis",
+      "Aphthous Stomatitis",
+      "Oral Leukoplakia"
+    ],
+    "total": 12480,
+    "train": 8736,
+    "val": 1872,
+    "test": 1872
+  },
+  "main": {
+    "Text-Only": [
+      0.712,
+      0.698,
+      0.791,
+      0.0,
+      0.142
+    ],
+    "Image-Only": [
+      0.781,
+      0.769,
+      0.842,
+      0.512,
+      0.118
+    ],
+    "Early-Fusion": [
+      0.803,
+      0.791,
+      0.861,
+      0.548,
+      0.104
+    ],
+    "Late-Fusion": [
+      0.819,
+      0.807,
+      0.873,
+      0.561,
+      0.097
+    ],
+    "ViT-Baseline": [
+      0.834,
+      0.822,
+      0.885,
+      0.583,
+      0.089
+    ],
+    "Cross-Attention": [
+      0.851,
+      0.84,
+      0.899,
+      0.607,
+      0.078
+    ],
+    "Proposed MFDOP": [
+      0.927,
+      0.918,
+      0.958,
+      0.712,
+      0.041
+    ]
+  },
+  "metrics": [
+    "accuracy",
+    "macro_f1",
+    "auc",
+    "lesion_iou",
+    "prognosis_calibration_error"
+  ],
+  "std": {
+    "accuracy": 0.006,
+    "macro_f1": 0.007,
+    "auc": 0.005,
+    "lesion_iou": 0.011,
+    "prognosis_calibration_error": 0.004
+  },
+  "ablation": {
+    "Full MFDOP": [
+      0.927,
+      0.918,
+      0.958,
+      0.712
+    ],
+    "No cross-modal fusion": [
+      0.812,
+      0.799,
+      0.856,
+      0.0
+    ],
+    "No prognosis branch": [
+      0.908,
+      0.9,
+      0.947,
+      0.698
+    ],
+    "No gated attention": [
+      0.869,
+      0.856,
+      0.904,
+      0.631
+    ],
+    "No pretrained text encoder": [
+      0.884,
+      0.872,
+      0.921,
+      0.667
+    ]
+  },
+  "sensitivity": {
+    "Fusion dropout": [
+      0.1,
+      0.5,
+      0.3,
+      0.882,
+      0.927,
+      0.871,
+      0.918
+    ],
+    "Fusion heads": [
+      2,
+      16,
+      8,
+      0.901,
+      0.927,
+      0.89,
+      0.918
+    ],
+    "Text encoder layers": [
+      2,
+      12,
+      6,
+      0.889,
+      0.927,
+      0.878,
+      0.918
+    ],
+    "Image patch size": [
+      8,
+      32,
+      16,
+      0.896,
+      0.927,
+      0.884,
+      0.918
+    ],
+    "Prognosis loss weight": [
+      0.1,
+      0.9,
+      0.5,
+      0.904,
+      0.927,
+      0.895,
+      0.918
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "train": {
+    "count": 1456,
+    "fraction": 0.1167
+  },
+  "val": {
+    "count": 312,
+    "fraction": 0.025
+  },
+  "test": {
+    "count": 312,
+    "fraction": 0.025
+  }
+}
