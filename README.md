@@ -62,5 +62,5 @@ reserve DOI; make it public only when the paper is accepted.
 Run:  python scripts/verify_metrics.py
 It validates the manifest, the split counts, and that all reported numbers in results/metrics.json are internally consistent.
 
-DOI placeholder: 10.5281/zenodo.ZENODO_DOI_PLACEHOLDER
+DOI placeholder: 10.5281/zenodo.25111193
 License: CC BY 4.0
